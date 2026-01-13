@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Job Form Autofill - Zobsai",
+  "version": "1.0.0",
+  "description": "Autofill common job application fields with one click.",
+  "permissions": ["tabs", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Autofill Job Form",
+    "default_icon": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
